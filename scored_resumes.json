@@ -1,0 +1,77 @@
+[
+    {
+        "file": "Rahul_Verma_Resume.docx",
+        "name": "rahul verma",
+        "email": "",
+        "phone": "",
+        "designation": "Frontend Developer",
+        "years_of_experience": 5,
+        "skills": [
+            "redux",
+            "html",
+            "css",
+            "react"
+        ],
+        "score": 35
+    },
+    {
+        "file": "Resume_5_Backend_Developer.docx",
+        "name": "ayush marthe",
+        "email": "candidate5@example.com",
+        "phone": "+91-900005000",
+        "designation": "Backend Developer",
+        "years_of_experience": 5,
+        "skills": [
+            "python",
+            "django",
+            "node.js",
+            "flask"
+        ],
+        "score": 35
+    },
+    {
+        "file": "Arjun_Mehta_Resume.docx",
+        "name": "arjun mehta",
+        "email": "",
+        "phone": "",
+        "designation": "Backend Developer",
+        "years_of_experience": 4,
+        "skills": [
+            "django",
+            "rest apis",
+            "python",
+            "postgresql"
+        ],
+        "score": 25
+    },
+    {
+        "file": "Sneha_Reddy_Resume.docx",
+        "name": "sneha reddy",
+        "email": "",
+        "phone": "",
+        "designation": "Machine Learning Engineer",
+        "years_of_experience": 5,
+        "skills": [
+            "python",
+            "scikit-learn",
+            "tensorflow",
+            "pandas"
+        ],
+        "score": 25
+    },
+    {
+        "file": "Resume_4_Machine_Learning_Engineer.docx",
+        "name": "santhosh",
+        "email": "candidate4@example.com",
+        "phone": "+91-900004000",
+        "designation": "Machine Learning Engineer",
+        "years_of_experience": 4,
+        "skills": [
+            "numpy",
+            "python",
+            "tensorflow",
+            "pytorch"
+        ],
+        "score": 20
+    }
+]
